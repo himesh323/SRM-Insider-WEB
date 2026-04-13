@@ -18,5 +18,6 @@ Open `http://localhost:3000`.
 - `/signup`: Frontend-only auth UI
 - `/dashboard`: Search + filter + save posts
 - `/post/[id]`: Full article page
-
+AUTHOR
+THOTA HIMESH
 
